@@ -1,0 +1,2 @@
+crm_opportunity_id,opportunity_name,status_stage,source,owner,created_at,expected_close_date,estimated_value,contact_name,contact_role,contact_email,contact_phone,company,address,original_description,source_url,notes_history_complete,files_available,last_synced_at,requirement_version,status
+,,,,,,,,,,,,,,,,UNKNOWN,,,V01,OPEN

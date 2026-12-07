@@ -1,0 +1,2 @@
+crm_opportunity_id,note_id,created_at,updated_at,author,original_note_text,source_reference,synced_at,note_classification,proposed_requirement_field,proposed_new_value,quotation_impact,confidence,sales_confirmation_status,confirmed_by,confirmed_at
+,,,,,,,,UNCLEAR_REQUIRES_REVIEW,,,,,PENDING,,

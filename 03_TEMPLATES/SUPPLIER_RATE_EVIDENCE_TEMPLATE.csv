@@ -1,0 +1,2 @@
+evidence_id,service_category,service_description,supplier_name,source_filename,source_page_sheet_row,received_date,rate,currency,unit_basis,valid_from,valid_to,service_dates_or_blackouts,tax_status,commission_status,availability_status,conditions,extraction_confidence,evidence_status,validated_by,validated_at,notes
+,,,,,,,,,,,,,,,,,,NEEDS_REVIEW,,,
